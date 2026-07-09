@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Skatecross Timer</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#111827" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>Skatecross Timer</h1>
+        <p>Heats · Cronómetro · Resultados</p>
+      </div>
+      <button id="installBtn" class="ghost hidden">Instalar</button>
+    </header>
+
+    <section class="card">
+      <h2>1. Alumnos</h2>
+      <p class="hint">Escribe un alumno por línea. Puedes agregar dorsal con “12 - Juan”.</p>
+      <textarea id="studentsInput" placeholder="Juan&#10;Ana&#10;Luis&#10;Carlos"></textarea>
+      <div class="row">
+        <label>
+          Alumnos por heat
+          <select id="heatSize">
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4" selected>4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+          </select>
+        </label>
+        <button id="createHeatsBtn">Crear heats</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Heat actual</h2>
+      <div class="heat-nav">
+        <button id="prevHeatBtn" class="ghost">← Anterior</button>
+        <strong id="heatTitle">Heat 1</strong>
+        <button id="nextHeatBtn" class="ghost">Siguiente →</button>
+      </div>
+
+      <div id="timerDisplay" class="timer">00:00.00</div>
+
+      <div class="controls">
+        <button id="startBtn" class="primary">▶ Iniciar</button>
+        <button id="pauseBtn">⏸ Pausar</button>
+        <button id="resetBtn" class="danger">↺ Reiniciar</button>
+      </div>
+
+      <div id="racersList" class="racers"></div>
+      <button id="finishHeatBtn" class="wide">Terminar heat</button>
+    </section>
+
+    <section class="card">
+      <h2>3. Ranking general</h2>
+      <div class="row">
+        <button id="exportBtn">Exportar CSV</button>
+        <button id="clearBtn" class="danger ghost">Borrar todo</button>
+      </div>
+      <div id="rankingList" class="ranking"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
