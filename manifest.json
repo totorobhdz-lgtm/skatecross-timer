@@ -1,9 +1,1 @@
-{
-  "name": "Skatecross Timer",
-  "short_name": "Skatecross",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#111827",
-  "icons": []
-}
+{"name":"Skatecross Timer V2","short_name":"Skatecross V2","start_url":"./index.html","display":"standalone","background_color":"#0f172a","theme_color":"#0f172a","icons":[]}

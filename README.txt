@@ -1,22 +1,24 @@
-Skatecross Timer - App web instalable
+SKATECROSS TIMER V2
 
-Cómo usar:
-1. Abre index.html en un navegador.
-2. Escribe un alumno por línea.
-3. Elige alumnos por heat.
-4. Presiona "Crear heats".
-5. En cada heat, presiona "Iniciar".
-6. Cuando un alumno llegue, toca su botón "Llegó".
-7. El cronómetro sigue corriendo para los demás.
-8. Exporta resultados en CSV para abrirlos en Excel.
+Funciones:
+- Registra alumnos una sola vez.
+- Asigna nivel a cada alumno.
+- Crea grupos guardados.
+- Arma heats rápidos agregando o quitando alumnos.
+- Maneja Heat A, Heat B y Heat C al mismo tiempo.
+- Cada heat tiene cronómetro independiente.
+- También puede iniciar los tres heats con un solo botón.
+- Registra tiempo y orden de llegada.
+- Ranking general por mejor tiempo.
+- Filtro por nivel.
+- Exportación CSV.
 
-Para instalar en Android:
-- Sube la carpeta a un hosting o abre la app desde un enlace web.
-- En Chrome: menú ⋮ > Agregar a pantalla principal.
+ACTUALIZAR EN GITHUB:
+1. Entra a tu repositorio skatecross-timer.
+2. Sube y reemplaza index.html, styles.css, app.js, manifest.json y sw.js.
+3. Confirma los cambios.
+4. Espera de 1 a 3 minutos.
+5. Abre el mismo enlace de GitHub Pages.
+6. Si sigue apareciendo la versión anterior, actualiza la página o elimina y vuelve a agregar la app a pantalla de inicio.
 
-Para instalar en iPad:
-- Abre el enlace en Safari.
-- Compartir > Agregar a pantalla de inicio.
-
-Nota:
-Para que funcione como PWA instalada y offline, lo ideal es publicarla en un hosting HTTPS.
+Los alumnos, grupos y resultados se guardan localmente en cada dispositivo.
